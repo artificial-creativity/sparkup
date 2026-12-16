@@ -1,4 +1,4 @@
-# SparkUp static site
+# SparkUp static website
 Deployable GitHub Pages version of SparkUp. Dependency-free static site.
 It uses only relative asset paths (`./styles.css`, `./app.js`), so it works from a repository subpath and from a custom domain. Navigation uses URL hashes (`#/`, `#/select-passion`, `#/challenge`, `#/download`), which avoids server-side route rewrites.
 
