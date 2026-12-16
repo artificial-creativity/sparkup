@@ -1,6 +1,6 @@
 # SparkUp static site
 
-This folder is the deployable GitHub Pages version of SparkUp. It is a dependency-free static site: upload the **contents** of this folder to the repository root, or rename this folder to `docs` and publish from `/docs` in the selected branch.
+This folder is the deployable GitHub Pages version of SparkUp. It is a dependency-free static site.
 
 It uses only relative asset paths (`./styles.css`, `./app.js`), so it works from a repository subpath and from a custom domain. Navigation uses URL hashes (`#/`, `#/select-passion`, `#/challenge`, `#/download`), which avoids server-side route rewrites.
 
